@@ -1,343 +1,941 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Psicoterapia Junguiana e Integración Psico-Espiritual</title>
-    <meta name="description" content="Psicoterapia online para adultos con enfoque junguiano. Integración psico-espiritual, trabajo con sueños, meditación y acompañamiento en crisis de sentido. Atención 100% online.">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
-    <style>
-        body { font-family: 'Inter', sans-serif; }
-        h1, h2, h3, .serif { font-family: 'Lora', serif; }
-        .bg-verde-agua { background-color: #78A083; }
-        .text-verde-agua { color: #78A083; }
-        .bg-azul-profundo { background-color: #34495E; }
-       .hero-gradient {background: rgba(52, 73, 94, 0.85); /* Esto deja el fondo azul sólido */ display: flex; align-items: center; justify-center;
-}
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Consulta de psicología online para adultos con Tomás Maruri Vivanco, Psicólogo. Enfoque integrativo: psicología analítica junguiana, humanista-transpersonal, Gestalt, Focusing y terapia sistémica." />
+  <title>Tomás Maruri Vivanco — Psicólogo | Psicoterapia Online</title>
+  <!-- NOTA DE CUMPLIMIENTO (Sección 19): No instalar Meta Pixel, Google Tag Manager ni etiquetas de seguimiento clínico en esta página. -->
+  <style>
+    :root {
+      --bg-primary: #F8F6F1;
+      --bg-secondary: #EFECE4;
+      --bg-card: #FFFFFF;
+      --text-primary: #1F2D2D;
+      --text-secondary: #4A5B5B;
+      --accent-primary: #244747;
+      --accent-hover: #183232;
+      --accent-warm: #A67C52;
+      --border-soft: #DCD6C8;
+      --alert-bg: #FBF4EE;
+      --alert-border: #D9A773;
+      --radius: 10px;
+      --shadow: 0 4px 18px rgba(31, 45, 45, 0.06);
+    }
 
-        /* Efecto blanco y negro → color al pasar el cursor */
-        .foto-perfil {
-            filter: grayscale(100%);
-            transition: filter 0.6s ease;
-        }
-        .foto-perfil:hover {
-            filter: grayscale(0%);
-        }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
 
-        /* NUEVO: fondo fijo del sitio */
-         body{
-            background-image: url('img/background.jpg'); /* cambia a .png si corresponde */
-            background-size: cover;
-            background-position: center;
-            background-repeat: no-repeat;
-            background-attachment: fixed; /* esto deja el fondo estático */
-        }
+    html {
+      scroll-behavior: smooth;
+    }
 
-        /* NUEVO: “tarjeta” para cada sección */
-        .section-card{
-            background: rgba(255, 252, 245, 0.90); /* blanco marfil 90% */
-            border-radius: 24px;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.10);
-            backdrop-filter: blur(4px); /* opcional: se ve elegante sobre el fondo */
-        }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      line-height: 1.65;
+      font-size: 16px;
+    }
 
-        /* NUEVO: contenedor para dejar margen lateral y ver el fondo */
-        .page-gutters{
-            max-width: 1100px;
-            margin-left: auto;
-            margin-right: auto;
-            padding-left: 24px;
-            padding-right: 24px;
-        }
-    </style>
+    a {
+      color: var(--accent-primary);
+      text-decoration: none;
+    }
+
+    /* Navegación */
+    header {
+      background-color: var(--bg-card);
+      border-bottom: 1px solid var(--border-soft);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .nav-container {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 1rem 1.5rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .brand {
+      font-weight: 700;
+      font-size: 1.05rem;
+      color: var(--accent-primary);
+      letter-spacing: -0.01em;
+    }
+
+    .brand span {
+      display: block;
+      font-weight: 400;
+      font-size: 0.82rem;
+      color: var(--text-secondary);
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 1.25rem;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      font-size: 0.92rem;
+      color: var(--text-secondary);
+      font-weight: 500;
+      transition: color 0.2s;
+    }
+
+    nav a:hover {
+      color: var(--accent-primary);
+    }
+
+    /* Contenedores generales */
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    section {
+      padding: 4rem 0;
+    }
+
+    .section-alt {
+      background-color: var(--bg-secondary);
+    }
+
+    h1, h2, h3 {
+      color: var(--accent-primary);
+      line-height: 1.25;
+    }
+
+    h2 {
+      font-size: 1.85rem;
+      margin-bottom: 1rem;
+    }
+
+    .section-intro {
+      color: var(--text-secondary);
+      max-width: 720px;
+      margin-bottom: 2.25rem;
+    }
+
+    /* Bloque 1: Encabezado / Hero */
+    .hero {
+      padding: 4.5rem 0 4rem;
+      background: linear-gradient(180deg, #FFFFFF 0%, var(--bg-primary) 100%);
+      border-bottom: 1px solid var(--border-soft);
+    }
+
+    .badge {
+      display: inline-block;
+      background-color: var(--bg-secondary);
+      color: var(--accent-primary);
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 0.35rem 0.85rem;
+      border-radius: 999px;
+      margin-bottom: 1.1rem;
+      letter-spacing: 0.02em;
+    }
+
+    .hero h1 {
+      font-size: 2.35rem;
+      max-width: 760px;
+      margin-bottom: 1.1rem;
+    }
+
+    .hero p {
+      font-size: 1.12rem;
+      color: var(--text-secondary);
+      max-width: 720px;
+      margin-bottom: 2rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    .btn-primary {
+      display: inline-block;
+      background-color: var(--accent-primary);
+      color: #FFFFFF;
+      padding: 0.9rem 1.75rem;
+      border-radius: var(--radius);
+      font-weight: 600;
+      font-size: 1rem;
+      border: none;
+      cursor: pointer;
+      transition: background-color 0.2s, transform 0.1s;
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent-hover);
+    }
+
+    .btn-secondary {
+      display: inline-block;
+      background-color: transparent;
+      color: var(--accent-primary);
+      padding: 0.85rem 1.5rem;
+      border-radius: var(--radius);
+      font-weight: 600;
+      font-size: 0.95rem;
+      border: 1px solid var(--accent-primary);
+      transition: background-color 0.2s;
+    }
+
+    .btn-secondary:hover {
+      background-color: rgba(36, 71, 71, 0.06);
+    }
+
+    /* Bloque 2: Presentación */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 240px 1fr;
+      gap: 2.25rem;
+      align-items: start;
+      background-color: var(--bg-card);
+      padding: 2.25rem;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      border: 1px solid var(--border-soft);
+    }
+
+    .profile-photo-wrap {
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      border-radius: var(--radius);
+      overflow: hidden;
+      background-color: var(--bg-secondary);
+      border: 1px solid var(--border-soft);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .profile-photo-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .avatar-fallback {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background-color: var(--accent-primary);
+      color: #FFFFFF;
+      font-size: 2.5rem;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+    }
+
+    .avatar-fallback span {
+      font-size: 0.78rem;
+      font-weight: 400;
+      opacity: 0.85;
+      margin-top: 0.35rem;
+    }
+
+    .credential-tag {
+      color: var(--accent-warm);
+      font-weight: 600;
+      font-size: 0.95rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .about-text p {
+      margin-bottom: 1rem;
+      color: var(--text-primary);
+    }
+
+    .quote-box {
+      margin-top: 1.25rem;
+      padding: 0.9rem 1.2rem;
+      border-left: 3px solid var(--accent-warm);
+      background-color: var(--bg-primary);
+      font-style: italic;
+      color: var(--text-secondary);
+      font-size: 0.95rem;
+    }
+
+    /* Bloque 3: Cómo funciona */
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.25rem;
+    }
+
+    .step-card {
+      background-color: var(--bg-card);
+      padding: 1.5rem;
+      border-radius: var(--radius);
+      border: 1px solid var(--border-soft);
+      box-shadow: var(--shadow);
+    }
+
+    .step-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background-color: var(--accent-primary);
+      color: #FFFFFF;
+      font-weight: 700;
+      font-size: 0.9rem;
+      margin-bottom: 0.85rem;
+    }
+
+    .step-card h3 {
+      font-size: 1.08rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .step-card p {
+      font-size: 0.94rem;
+      color: var(--text-secondary);
+    }
+
+    /* Bloque 4: Modalidad online y límites */
+    .info-cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+      margin-bottom: 1.75rem;
+    }
+
+    .card {
+      background-color: var(--bg-card);
+      padding: 1.75rem;
+      border-radius: var(--radius);
+      border: 1px solid var(--border-soft);
+      box-shadow: var(--shadow);
+    }
+
+    .card h3 {
+      font-size: 1.12rem;
+      margin-bottom: 0.65rem;
+    }
+
+    .card p {
+      font-size: 0.95rem;
+      color: var(--text-secondary);
+    }
+
+    .crisis-banner {
+      background-color: var(--alert-bg);
+      border: 1px solid var(--alert-border);
+      border-left: 5px solid var(--accent-warm);
+      padding: 1.4rem 1.6rem;
+      border-radius: var(--radius);
+    }
+
+    .crisis-banner h3 {
+      color: #7A4B22;
+      font-size: 1.05rem;
+      margin-bottom: 0.45rem;
+    }
+
+    .crisis-banner p {
+      font-size: 0.94rem;
+      color: #4A3520;
+    }
+
+    /* Bloque 5 y 6: Enfoque y Honorarios */
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2rem;
+    }
+
+    .fees-list {
+      list-style: none;
+      margin-top: 1rem;
+    }
+
+    .fees-list li {
+      padding: 0.7rem 0;
+      border-bottom: 1px solid var(--border-soft);
+      font-size: 0.95rem;
+    }
+
+    .fees-list li:last-child {
+      border-bottom: none;
+    }
+
+    /* Bloque 7: Preguntas frecuentes */
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+    }
+
+    details {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius);
+      padding: 1.15rem 1.4rem;
+    }
+
+    summary {
+      font-weight: 600;
+      color: var(--accent-primary);
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    summary::-webkit-details-marker {
+      display: none;
+    }
+
+    summary::after {
+      content: "+";
+      font-size: 1.3rem;
+      font-weight: 400;
+      color: var(--accent-warm);
+    }
+
+    details[open] summary::after {
+      content: "−";
+    }
+
+    details p {
+      margin-top: 0.85rem;
+      font-size: 0.95rem;
+      color: var(--text-secondary);
+      border-top: 1px solid var(--border-soft);
+      padding-top: 0.85rem;
+    }
+
+    /* Bloque 8: Contacto y Formulario Mínimo */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.15fr;
+      gap: 2rem;
+      align-items: start;
+    }
+
+    .whatsapp-box {
+      background-color: var(--bg-card);
+      padding: 2rem;
+      border-radius: var(--radius);
+      border: 1px solid var(--border-soft);
+      box-shadow: var(--shadow);
+    }
+
+    .btn-whatsapp {
+      display: inline-block;
+      background-color: #1F6E43;
+      color: #FFFFFF;
+      padding: 0.95rem 1.5rem;
+      border-radius: var(--radius);
+      font-weight: 600;
+      margin: 1.25rem 0;
+      transition: background-color 0.2s;
+    }
+
+    .btn-whatsapp:hover {
+      background-color: #175433;
+    }
+
+    .contact-details {
+      list-style: none;
+      margin-top: 1rem;
+      font-size: 0.93rem;
+      color: var(--text-secondary);
+    }
+
+    .contact-details li {
+      margin-bottom: 0.45rem;
+    }
+
+    .form-box {
+      background-color: var(--bg-card);
+      padding: 2rem;
+      border-radius: var(--radius);
+      border: 1px solid var(--border-soft);
+      box-shadow: var(--shadow);
+    }
+
+    .form-group {
+      margin-bottom: 1.1rem;
+    }
+
+    label {
+      display: block;
+      font-weight: 600;
+      font-size: 0.9rem;
+      margin-bottom: 0.35rem;
+      color: var(--text-primary);
+    }
+
+    input[type="text"],
+    select,
+    textarea {
+      width: 100%;
+      padding: 0.7rem 0.85rem;
+      border: 1px solid var(--border-soft);
+      border-radius: 6px;
+      font-family: inherit;
+      font-size: 0.95rem;
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+    }
+
+    input:focus,
+    select:focus,
+    textarea:focus {
+      outline: 2px solid var(--accent-primary);
+      border-color: transparent;
+      background-color: #FFFFFF;
+    }
+
+    .helper-note {
+      font-size: 0.82rem;
+      color: var(--text-secondary);
+      margin-top: 0.3rem;
+    }
+
+    .checkbox-group {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.6rem;
+      margin: 1.1rem 0 1.4rem;
+      font-size: 0.88rem;
+      color: var(--text-secondary);
+    }
+
+    .checkbox-group input {
+      margin-top: 0.25rem;
+    }
+
+    .thank-you-box {
+      display: none;
+      background-color: #EEF6F2;
+      border: 1px solid #9EC5B0;
+      border-left: 5px solid #1F6E43;
+      padding: 1.5rem;
+      border-radius: var(--radius);
+      margin-top: 1rem;
+    }
+
+    .thank-you-box h3 {
+      color: #184D30;
+      margin-bottom: 0.5rem;
+    }
+
+    /* Footer y Privacidad */
+    footer {
+      background-color: var(--accent-primary);
+      color: #E8ECEC;
+      padding: 2.75rem 0;
+      font-size: 0.88rem;
+    }
+
+    .footer-grid {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+      margin-bottom: 1.5rem;
+      padding-bottom: 1.5rem;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+    }
+
+    footer a {
+      color: #FFFFFF;
+      text-decoration: underline;
+    }
+
+    @media (max-width: 768px) {
+      .hero h1 {
+        font-size: 1.85rem;
+      }
+      .about-grid,
+      .two-col,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+      .profile-photo-wrap {
+        max-width: 200px;
+      }
+    }
+  </style>
 </head>
-<body class="bg-gray-50 text-gray-800 leading-relaxed">
+<body>
 
-    <!-- Navegación -->
-    <nav class="fixed w-full z-50 bg-white/90 backdrop-blur-md shadow-sm">
-        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
-            <div class="text-xl font-bold tracking-wider text-azul-profundo serif">PSICOLOGÍA & ESPIRITUALIDAD</div>
-            <div class="hidden md:flex space-x-8 text-sm font-medium uppercase tracking-widest">
-                <a href="#sobre-mi" class="hover:text-verde-agua transition">Sobre Mí</a>
-                <a href="#servicios" class="hover:text-verde-agua transition">Servicios</a>
-                <a href="#materiales" class="hover:text-verde-agua transition">Materiales</a>
-                <a href="#testimonios" class="hover:text-verde-agua transition">Testimonios</a>
-                <a href="#contacto" class="bg-verde-agua text-white px-4 py-2 rounded hover:bg-opacity-90 transition">Contacto</a>
-            </div>
-        </div>
-    </nav>
-
-    <!-- Hero Section -->
-    <header class="h-screen flex items-center justify-center text-center text-white hero-gradient px-1">
-        <div class="mb-15 max-w-3xl">
-            <h1 class="text-4xl md:text-6xl mb-10 italic">El Camino hacia la Individuación</h1>
-            <p class="text-lg md:text-xl mb-2 font-light tracking-wide">Psicoterapia Profunda (enfoque psicoanalítico Junguiano)</p> 
-            <p class="text-lg md:text-xl mb-8 font-light tracking-wide">Procesos para el desarrollo Psico-Espiritual.</p> 
-            <p class="text-lg md:text-xl mb-10 italic font-light tracking-wide">Un puente entre la psicología clínica y la sabiduría ancestral.</p>
-            <a href="https://wa.me/+56966712374?text=Hola%20Tom%C3%A1s,%20quisiera%20informaci%C3%B3n%20sobre%20psicoterapia%20online." class="inline-block bg-verde-agua text-white px-8 py-4 rounded-full text-lg font-semibold hover:scale-105 transition-transform shadow-lg">
-                <i class="fab fa-whatsapp mr-2"></i> Solicitar Información
-            </a>
-        </div>
-    </header>
-
-    <!-- Sobre Mí -->
-    <section id="sobre-mi" class="py-24 px-6 max-w-full mx-auto">
-        <div class="page-gutters">
-        <div class="section-card px-10 py-12">
-            
-            <!-- Títulos centrados arriba de todo el recuadro -->
-            <div class="text-center mb-12">
-                <h2 class="text-3xl mb-2 text-azul-profundo">Sobre mí:</h2>
-                <h2 class="text-4xl text-azul-profundo">Un encuentro entre Oriente y Occidente</h2>
-            </div>
-
-            <!-- Contenido en dos columnas (Texto e Imagen) -->
-            <div class="grid md:grid-cols-2 gap-12 items-center">
-                <div class="space-y-6">
-                <p class="mb-4 text-gray-600">Psicólogo de formación Humanista-Transpersonal (2015), he dedicado mi carrera a explorar las profundidades de la psique humana, con una mirada que integra los conocimientos de Occidente a través de la Psicología Analítica de Carl Gustav Jung, la sabiduría oriental y las prácticas contemplativas, junto a la sabiduría de las tradiciones ancestrales de nuestro territorio.</p>
-                <p class="mb-4 text-gray-600">Mi experiencia se nutre de tres vertientes profundas: 1) Formación profesional y posterior especialización en Psicología analítica Junguiana; 2) Formación como Instructor-Guía de Desarrollo psico-espiritual en la India (2011 y 2014) junto con monjes y maestros espirituales, integrando la meditación y el ritual simbólico en la práctica clínica; 3) sumado a un camino personal de crecimiento a través del Camino Rojo Lakota con la guía de Líderes representantes de sus comnidades.</p>
-            </div>
-
-            <div class="bg-gray-200 h-96 rounded-lg shadow-inner flex items-center justify-center overflow-hidden">
-                    <img src="img/perfil.png" alt="Tomás Maruri" class="w-full h-full object-cover foto-perfil">
-                </div>
-            </div>
-
-            <!-- Frase de Jung centrada abajo de todo el recuadro -->
-            <div class="mt-12 pt-8 border-t border-gray-100">
-                <p class="text-center text-gray-600 italic text-lg">
-                    "Quien mira hacia afuera, sueña; quien mira hacia adentro, despierta." — C.G. Jung
-                </p>
-            </div>
-            
-            </div>
-        </div>
-    </section>
-
-    <!-- Servicios -->
-    <section id="servicios" class="py-24 bg-white px-6">
-        <div class="max-w-7xl mx-auto text-center">
-            <h2 class="text-3xl mb-16 text-azul-profundo">Propuesta Terapéutica</h2>
-            <div class="grid md:grid-cols-3 gap-8">
-                <div class="p-8 border border-gray-100 rounded-xl hover:shadow-xl transition group">
-                    <div class="text-verde-agua text-4xl mb-6"><i class="fas fa-moon"></i></div>
-                    <h3 class="text-xl mb-4 font-bold">Psicoterapia Junguiana</h3>
-                    <p class="text-gray-500 text-sm">Análisis de sueños, trabajo con la sombra y el proceso de individuación para adultos en modalidad online.</p>
-                </div>
-                <div class="p-8 border border-gray-100 rounded-xl hover:shadow-xl transition group">
-                    <div class="text-verde-agua text-4xl mb-6"><i class="fas fa-om"></i></div>
-                    <h3 class="text-xl mb-4 font-bold">Integración Espiritual</h3>
-                    <p class="text-gray-500 text-sm">Acompañamiento en crisis de sentido y procesos de despertar utilizando herramientas de meditación y rituales.</p>
-                </div>
-                <div class="p-8 border border-gray-100 rounded-xl hover:shadow-xl transition group">
-                    <div class="text-verde-agua text-4xl mb-6"><i class="fas fa-laptop-house"></i></div>
-                    <h3 class="text-xl mb-4 font-bold">Sesiones Online</h3>
-                    <p class="text-gray-500 text-sm">Espacio seguro y profesional desde cualquier lugar del mundo, priorizando la profundidad del encuentro.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Materiales -->
-<section id="materiales" class="py-24 px-6 max-w-full mx-auto">
-    <div class="page-gutters">
-        <div class="section-card p-10 md:p-16">
-            
-            <!-- Título centrado -->
-            <h2 class="text-3xl mb-16 text-center text-azul-profundo">Recursos y Materiales</h2>
-            
-            <!-- Contenedor de la lista -->
-            <div class="max-w-3xl mx-auto space-y-8">
-                
-                <!-- Material 1 -->
-                <div class="flex flex-col md:flex-row md:items-center justify-between border-b border-gray-100 pb-6 group">
-                    <div class="mb-4 md:mb-0">
-                        <h3 class="text-xl font-semibold text-gray-800 group-hover:text-verde-agua transition">Guía de Introducción al Análisis de Sueños</h3>
-                        <p class="text-gray-500">Un pequeño PDF para comenzar a registrar tu mundo interno.</p>
-                    </div>
-                    <a href="#" class="inline-block text-verde-agua font-bold border-b-2 border-transparent hover:border-verde-agua transition whitespace-nowrap">
-                        Descargar Gratis
-                    </a>
-                </div>
-
-                <!-- Material 2 -->
-                <div class="flex flex-col md:flex-row md:items-center justify-between border-b border-gray-100 pb-6 group">
-                    <div class="mb-4 md:mb-0">
-                        <h3 class="text-xl font-semibold text-gray-800 group-hover:text-verde-agua transition">Bitácora de Meditación Diaria</h3>
-                        <p class="text-gray-500">Plantilla para seguimiento de práctica contemplativa.</p>
-                    </div>
-                    <a href="#" class="inline-block text-verde-agua font-bold border-b-2 border-transparent hover:border-verde-agua transition whitespace-nowrap">
-                        Descargar Gratis
-                    </a>
-                </div>
-
-                <!-- Material 3 -->
-                <div class="flex flex-col md:flex-row md:items-center justify-between border-b border-gray-100 pb-6 group">
-                    <div class="mb-4 md:mb-0">
-                        <h3 class="text-xl font-semibold text-gray-800 group-hover:text-verde-agua transition">Lecturas Sugeridas: Iniciación a Jung</h3>
-                        <p class="text-gray-500">Lista de libros recomendados para profundizar en la psicología analítica.</p>
-                    </div>
-                    <a href="#" class="inline-block text-verde-agua font-bold border-b-2 border-transparent hover:border-verde-agua transition whitespace-nowrap">
-                        Ver lista
-                    </a>
-                </div>
-
-                <!-- Material 4 (Ejemplo extra para que edites) -->
-                <div class="flex flex-col md:flex-row md:items-center justify-between border-b border-gray-100 pb-6 group">
-                    <div class="mb-4 md:mb-0">
-                        <h3 class="text-xl font-semibold text-gray-800 group-hover:text-verde-agua transition">Taller: El Mapa del Alma</h3>
-                        <p class="text-gray-500">Información sobre próximos encuentros grupales online.</p>
-                    </div>
-                    <a href="#" class="inline-block text-verde-agua font-bold border-b-2 border-transparent hover:border-verde-agua transition whitespace-nowrap">
-                        Más información
-                    </a>
-                </div>
-
-            </div>
-        </div>
+  <!-- ENCABEZADO DE NAVEGACIÓN -->
+  <header>
+    <div class="nav-container">
+      <a href="#" class="brand">
+        Tomás Maruri Vivanco
+        <span>Psicólogo · Modalidad Online</span>
+      </a>
+      <nav aria-label="Navegación principal">
+        <ul>
+          <li><a href="#sobre-mi">Sobre mí</a></li>
+          <li><a href="#proceso">Cómo funciona</a></li>
+          <li><a href="#modalidad">Modalidad online</a></li>
+          <li><a href="#honorarios">Honorarios</a></li>
+          <li><a href="#preguntas">Preguntas frecuentes</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
     </div>
-</section>
+  </header>
 
-    <!-- Testimonios -->
-    <section id="testimonios" class="py-24 bg-azul-profundo text-white px-6">
-        <div class="max-w-4xl mx-auto text-center">
+  <!-- BLOQUE 1: ENCABEZADO PRINCIPAL -->
+  <section class="hero">
+    <div class="container">
+      <span class="badge">Psicoterapia Individual · Adultos · Modalidad Online</span>
+      <h1>Consulta de psicología online con un proceso claro y confidencial</h1>
+      <p>
+        Atención individual en español para adultos en Chile (y residentes hispanohablantes en países donde la normativa local permite la telepsicología). La primera consulta permite conocer cómo trabajo y valorar juntos la modalidad y el encaje profesional.
+      </p>
+      <div class="hero-actions">
+        <a href="#contacto" class="btn-primary">Consultar disponibilidad</a>
+        <a href="#proceso" class="btn-secondary">Conocer el proceso</a>
+      </div>
+    </div>
+  </section>
 
-            <!-- Carrusel de testimonios -->
-            <div class="relative">
-                <!-- Icono de cita -->
-                <i class="fas fa-quote-left text-4xl mb-8 text-verde-agua opacity-50"></i>
+  <!-- BLOQUE 2: PRESENTACIÓN PROFESIONAL -->
+  <section id="sobre-mi">
+    <div class="container">
+      <h2>Sobre mí</h2>
+      <div class="about-grid">
+        <div class="profile-photo-wrap" id="photo-container">
+          <!-- Reemplaza "perfil.jpg" por el nombre exacto de tu archivo de fotografía en GitHub si tiene otro nombre -->
+          <img src="perfil.jpg" alt="Tomás Maruri Vivanco, Psicólogo" onerror="this.style.display='none'; document.getElementById('avatar-fallback').style.display='flex';" />
+          <div class="avatar-fallback" id="avatar-fallback" style="display: none;">
+            TM
+            <span>Psicólogo</span>
+          </div>
+        </div>
+        <div class="about-text">
+          <div class="credential-tag">Tomás Maruri Vivanco — Psicólogo</div>
+          <p>
+            Psicólogo de formación Humanista-Transpersonal (2015), residente en Santiago de Chile, con atención exclusivamente online en español para adultos.
+          </p>
+          <p>
+            Mi trabajo clínico integra la Psicología Analítica de Carl Gustav Jung, la terapia Gestalt, el Focusing, la terapia sistémica y la incorporación prudente de prácticas contemplativas y atención plena (<em>mindfulness</em>) cuando resultan clínicamente apropiadas. Mi propósito es ofrecer un espacio de escucha riguroso, respetuoso y adaptado a cada proceso personal.
+          </p>
+          <div class="quote-box">
+            «Quien mira hacia afuera, sueña; quien mira hacia adentro, despierta.» — C. G. Jung
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
 
-                <!-- Contenedor de testimonios -->
-                <div id="testimonios-container" class="overflow-hidden">
-                    <div class="testimonio active">
-                        <div class="mb-8 italic text-xl font-light">
-                            ""A través del curso logré conectar con el presente y experimentar una profunda paz interior. Ahora percibo la belleza en lo cotidiano, me siento parte de un todo y he ganado la seguridad para poner límites sin culpa, aceptando a los demás con amor y gratitud.""
-                        </div>
-                        <p class="uppercase tracking-widest text-sm font-bold">— K. Matamala. Participante de Proceso "Viaje a la Unidad"</p>
-                    </div>
-                    <div class="testimonio hidden">
-                        <div class="mb-8 italic text-xl font-light">
-                            ""Esta experiencia me brindó una fortaleza inesperada para enfrentar momentos difíciles. Ante una ruptura personal, logré reaccionar con una pureza y claridad que no conocía, aprendiendo a abrazar el dolor de manera positiva y sin perder mi paz interior. Siento que mi forma de vincularme con el entorno se ha transformado, permitiéndome actuar desde el amor y la aceptación."
-                        </div>
-                        <p class="uppercase tracking-widest text-sm font-bold">— Participante Proceso "Viaje a la Unidad"</p>
-                    </div>
-                    <div class="testimonio hidden">
-                        <div class="mb-8 italic text-xl font-light">
-                            "Encontré en este espacio una integración real entre mi vida espiritual y mi salud mental. Algo que no había logrado en ningún otro proceso terapéutico."
-                        </div>
-                        <p class="uppercase tracking-widest text-sm font-bold">— Paciente internacional, online</p>
-                    </div>
-                </div>
+  <!-- BLOQUE 3: CÓMO FUNCIONA EL PROCESO -->
+  <section id="proceso" class="section-alt">
+    <div class="container">
+      <h2>Cómo funciona el proceso</h2>
+      <p class="section-intro">
+        Un recorrido transparente desde el primer contacto hasta la decisión compartida sobre tu proceso terapéutico.
+      </p>
+      <div class="steps-grid">
+        <div class="step-card">
+          <div class="step-num">1</div>
+          <h3>Solicitud de información</h3>
+          <p>Me escribes por WhatsApp o mediante el formulario breve indicando solo tu ubicación y disponibilidad horaria, sin necesidad de enviar detalles clínicos.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">2</div>
+          <h3>Confirmación de cobertura y horarios</h3>
+          <p>Verifico que te encuentres en una jurisdicción habilitada y te comparto los bloques horarios disponibles según mi agenda.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">3</div>
+          <h3>Claridad de condiciones</h3>
+          <p>Antes de agendar, revisas con total transparencia los honorarios, la duración de la sesión y las condiciones de cancelación.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">4</div>
+          <h3>Primera consulta online</h3>
+          <p>Un encuentro inicial de 50 minutos para conversar el motivo general de tu búsqueda, explicarte mi forma de trabajar y valorar si la modalidad online es adecuada para ti, sin compromiso de continuidad.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">5</div>
+          <h3>Decisión compartida</h3>
+          <p>Acordamos juntos si iniciamos un proceso terapéutico o si conviene orientarte hacia otra alternativa asistencial.</p>
+        </div>
+      </div>
+    </div>
+  </section>
 
-                <!-- Botones de navegación -->
-                <div class="flex justify-center items-center gap-8 mt-10">
-                    <button onclick="cambiarTestimonio(-1)"
-                        class="w-12 h-12 rounded-full border-2 border-white/40 hover:border-verde-agua hover:text-verde-agua transition flex items-center justify-center text-white text-lg">
-                        <i class="fas fa-chevron-left"></i>
-                    </button>
+  <!-- BLOQUE 4: MODALIDAD ONLINE Y LÍMITES -->
+  <section id="modalidad">
+    <div class="container">
+      <h2>Modalidad online y cuidado del espacio</h2>
+      <p class="section-intro">
+        La atención a distancia requiere condiciones técnicas y éticas claras para resguardar tu privacidad y bienestar.
+      </p>
+      <div class="info-cards">
+        <div class="card">
+          <h3>Plataforma y entorno privado</h3>
+          <p>
+            Las sesiones se realizan por videollamada mediante conexión cifrada. Para cuidar tu confidencialidad, necesitarás conectarte desde un lugar privado, con buena conexión a internet y un dispositivo con cámara y audio.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Acuerdo previo y confidencialidad</h3>
+          <p>
+            Antes de iniciar un proceso formalizaremos un consentimiento informado que incluye tus datos de contacto, ubicación habitual, una persona de confianza para emergencias y el protocolo de reconexión telefónica si fallara internet. Todas las sesiones son confidenciales y <strong>no se graban</strong>.
+          </p>
+        </div>
+      </div>
 
-                    <!-- Indicadores de puntos -->
-                    <div class="flex gap-2" id="indicadores"></div>
+      <div class="crisis-banner" role="alert">
+        <h3>Límites de la modalidad online y atención en crisis</h3>
+        <p>
+          La modalidad online no es adecuada si requieres atención presencial o atraviesas una crisis aguda. <strong>Este espacio no presta atención de urgencia:</strong> ante una situación de riesgo inmediato en Chile, comunícate gratuitamente las 24 horas con la Línea de Prevención del Suicidio del MINSAL (<strong>*4141</strong>), Salud Responde (<strong>600 360 7777</strong>), llama al <strong>131</strong> (SAMU) o acude al servicio de urgencia más cercano.
+        </p>
+      </div>
+    </div>
+  </section>
 
-                    <button onclick="cambiarTestimonio(1)"
-                        class="w-12 h-12 rounded-full border-2 border-white/40 hover:border-verde-agua hover:text-verde-agua transition flex items-center justify-center text-white text-lg">
-                        <i class="fas fa-chevron-right"></i>
-                    </button>
-                </div>
+  <!-- BLOQUES 5 Y 6: ENFOQUE TERAPÉUTICO Y HONORARIOS -->
+  <section id="honorarios" class="section-alt">
+    <div class="container">
+      <div class="two-col">
+        <div class="card">
+          <h2>Enfoque terapéutico</h2>
+          <p style="margin-bottom: 1rem; color: var(--text-secondary);">
+            Un espacio de escucha adaptado a tu proceso y a los objetivos que acordemos tras nuestra valoración profesional inicial.
+          </p>
+          <p style="margin-bottom: 1rem;">
+            Mi práctica integra la Psicología Analítica Junguiana, la psicología humanista-transpersonal, la terapia Gestalt y el Focusing.
+          </p>
+          <p>
+            Cuando resulta clínicamente apropiado y estás de acuerdo, el proceso puede incorporar prácticas breves de atención plena (<em>mindfulness</em>) como un recurso complementario dentro de la psicoterapia, adaptadas a tu ritmo y preferencias, sin presentarse como una solución universal.
+          </p>
+        </div>
+
+        <div class="card">
+          <h2>Honorarios y funcionamiento</h2>
+          <ul class="fees-list">
+            <li><strong>Valor por sesión:</strong> Entre <strong>$25.000 y $40.000 CLP</strong> (la tarifa de <strong>$40.000 CLP</strong> incluye boleta de honorarios electrónica reembolsable en Isapre, según las condiciones de tu plan).</li>
+            <li><strong>Duración:</strong> <strong>50 minutos</strong> por sesión individual.</li>
+            <li><strong>Medio de pago:</strong> Transferencia electrónica previa a cada sesión.</li>
+            <li><strong>Reagendamiento y cancelaciones:</strong> Si necesitas mover o cancelar tu hora sin costo, solo te pido avisar con al menos <strong>24 horas de anticipación</strong>.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BLOQUE 7: PREGUNTAS FRECUENTES -->
+  <section id="preguntas">
+    <div class="container">
+      <h2>Preguntas frecuentes</h2>
+      <p class="section-intro">
+        Información práctica antes de solicitar tu primera consulta.
+      </p>
+      <div class="faq-list">
+        <details>
+          <summary>¿Qué ocurre con mi motivo de consulta antes de empezar?</summary>
+          <p>El motivo de tu consulta lo conversaremos directamente antes de la primera sesión. Por resguardo de tu privacidad, no es necesario que envíes antecedentes clínicos por escrito en el formulario ni por WhatsApp.</p>
+        </details>
+        <details>
+          <summary>¿La primera consulta me obliga a iniciar un proceso?</summary>
+          <p>No. Es un encuentro inicial para conocernos, conversar sobre lo que buscas, explicarte cómo trabajo y valorar juntos si la modalidad online es adecuada para ti, sin compromiso de continuidad.</p>
+        </details>
+        <details>
+          <summary>¿Puedo reembolsar en Isapre?</summary>
+          <p>Sí, en la tarifa de $40.000 CLP emito boleta de honorarios electrónica válida para reembolso en Isapre según la cobertura de tu plan.</p>
+        </details>
+        <details>
+          <summary>¿Qué necesito para conectarme?</summary>
+          <p>Un espacio físico privado donde puedas hablar con tranquilidad, conexión estable a internet y un dispositivo con cámara y audio.</p>
+        </details>
+        <details>
+          <summary>¿Cómo se protege mi privacidad?</summary>
+          <p>Todas las sesiones son estrictamente confidenciales y nunca se graban. Antes de iniciar el proceso acordamos mediante consentimiento informado las pautas de confidencialidad y resguardo de datos.</p>
+        </details>
+        <details>
+          <summary>¿Atienden urgencias o crisis?</summary>
+          <p>No. Este es un espacio de psicoterapia programada. Si tú o alguien cercano atraviesa una situación de riesgo inmediato en Chile, comunícate gratis las 24 horas con la Línea de Prevención del Suicidio del MINSAL (<strong>*4141</strong>), Salud Responde (<strong>600 360 7777</strong>), llama al <strong>131</strong> (SAMU) o acude al servicio de urgencia más cercano.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- BLOQUE 8: CONTACTO Y FORMULARIO MÍNIMO -->
+  <section id="contacto" class="section-alt">
+    <div class="container">
+      <h2>Consultar disponibilidad</h2>
+      <p class="section-intro">
+        El motivo de tu consulta lo conversaremos antes de la primera sesión; por este medio solo indícame tus datos logísticos para coordinar horarios.
+      </p>
+
+      <div class="contact-grid">
+        <div class="whatsapp-box">
+          <h3>Contacto directo por WhatsApp</h3>
+          <p style="margin-top: 0.65rem; color: var(--text-secondary);">
+            Respondo personalmente. Para revisar disponibilidad, solo indícame tu país o ciudad, si la consulta es para ti (mayor de 18 años) y tu disponibilidad horaria.
+          </p>
+          <a
+            href="https://wa.me/56966712374?text=Hola%20Tom%C3%A1s%2C%20quisiera%20consultar%20disponibilidad%20para%20una%20primera%20consulta%20online.%20Me%20conecto%20desde%3A%20%5Bpa%C3%ADs%2Fciudad%5D%2C%20soy%20mayor%20de%2018%20a%C3%B1os%20y%20mi%20disponibilidad%20horaria%20es%3A%20"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-whatsapp"
+          >
+            Escribir por WhatsApp
+          </a>
+          <ul class="contact-details">
+            <li><strong>Teléfono / WhatsApp:</strong> +56 9 6671 2374</li>
+            <li><strong>Correo:</strong> ps.tomasmaruri@gmail.com</li>
+            <li><strong>Modalidad:</strong> Modalidad Online (Adultos en español)</li>
+          </ul>
+        </div>
+
+        <div class="form-box">
+          <h3>Formulario breve de disponibilidad</h3>
+          <form id="contactForm">
+            <div class="form-group">
+              <label for="nombre">Nombre *</label>
+              <input type="text" id="nombre" name="nombre" required placeholder="Tu nombre" />
             </div>
 
-        </div>
-    </section>
-
-    <script>
-        // Lógica del carrusel de testimonios
-        let testimonioActual = 0;
-        const testimonios = document.querySelectorAll('.testimonio');
-        const indicadoresContainer = document.getElementById('indicadores');
-
-        // Crear puntos indicadores
-        testimonios.forEach((_, i) => {
-            const punto = document.createElement('button');
-            punto.className = 'w-2 h-2 rounded-full transition ' + (i === 0 ? 'bg-verde-agua' : 'bg-white/30');
-            punto.onclick = () => irA(i);
-            indicadoresContainer.appendChild(punto);
-        });
-
-        function irA(index) {
-            testimonios[testimonioActual].classList.add('hidden');
-            testimonios[testimonioActual].classList.remove('active');
-            indicadoresContainer.children[testimonioActual].className = 'w-2 h-2 rounded-full transition bg-white/30';
-
-            testimonioActual = (index + testimonios.length) % testimonios.length;
-
-            testimonios[testimonioActual].classList.remove('hidden');
-            testimonios[testimonioActual].classList.add('active');
-            indicadoresContainer.children[testimonioActual].className = 'w-2 h-2 rounded-full transition bg-verde-agua';
-        }
-
-        function cambiarTestimonio(direccion) {
-            irA(testimonioActual + direccion);
-        }
-    </script>
-
-
-<!-- Preguntas frecuentes -->
-    <section id="preguntas-frecuentes" class="py-24 px-6 max-w-full mx-auto">
-    <div class="page-gutters">
-        <div class="section-card p-10">
-            <h2 class="text-3xl mb-12 text-center text-azul-profundo">
-  <a href="faq.html" class="hover:text-verde-agua transition">Preguntas Frecuentes</a>
-</h2>
-            <div class="bg-white p-8 rounded-2xl shadow-sm flex flex-col md:flex-row items-center justify-between">
-                <div class="mb-6 md:mb-0">
-                    <h3 class="text-xl font-normal mb-2">Enfoque terapéutico, duración de las sesiones, valores y posibilidad de reembolso</h3>
-                </div>
-                <a href="faq.html" class="text-verde-agua font-bold border-b-2 border-verde-agua hover:text-azul-profundo transition">Aquí</a>
+            <div class="form-group">
+              <label for="contactoInput">Dato de contacto (WhatsApp o correo) *</label>
+              <input type="text" id="contactoInput" name="contactoInput" required placeholder="+56 9 ... o tu@correo.com" />
             </div>
-        </div>
-    </section>
 
-
-
-    <!-- Contacto -->
-    <section id="contacto" class="py-24 px-6 bg-white">
-        <div class="max-w-3xl mx-auto text-center">
-            <h2 class="text-3xl mb-6 text-azul-profundo">Comencemos el viaje</h2>
-            <p class="mb-12 text-gray-600">Si sientes el llamado a explorar tu mundo interno, te invito a una primera toma de contacto vía WhatsApp.</p>
-            
-            <div class="grid md:grid-cols-2 gap-12 text-left">
-                <div class="space-y-6">
-                    <h4 class="font-bold text-lg">Información de contacto</h4>
-                    <p class="flex items-center text-gray-600"><i class="fab fa-whatsapp w-8 text-verde-agua text-xl"></i> +56 9 6671 2374</p>
-                    <p class="flex items-center text-gray-600"><i class="far fa-envelope w-8 text-verde-agua text-xl"></i> ps.tomasmaruri@gmail.com</p>
-                    <p class="flex items-center text-gray-600"><i class="fas fa-globe w-8 text-verde-agua text-xl"></i> Modalidad Online Global</p>
-                </div>
-
-                <div class="space-y-4">
-  <a href="https://wa.me/56966712374?text=Hola%20Tom%C3%A1s,%20quisiera%20solicitar%20informaci%C3%B3n%20sobre%20psicoterapia%20online."
-     class="block text-center bg-verde-agua text-white py-4 rounded-lg font-semibold hover:bg-opacity-90 transition">
-    <i class="fab fa-whatsapp mr-2"></i> Solicitar información por WhatsApp
-  </a>
-
-  <p class="text-sm text-gray-500">
-    Respondo personalmente. Si puedes, incluye: motivo de consulta, país/horario y disponibilidad.
-  </p>
-</div>
+            <div class="form-group">
+              <label for="ubicacion">País / Ciudad desde donde te conectarías *</label>
+              <input type="text" id="ubicacion" name="ubicacion" required placeholder="Ej. Santiago, Chile" />
             </div>
+
+            <div class="form-group">
+              <label for="franja">Franja horaria preferida *</label>
+              <select id="franja" name="franja" required>
+                <option value="">Selecciona una opción...</option>
+                <option value="Mañana (09:00 a 13:00 hrs Chile)">Mañana (09:00 a 13:00 hrs Chile)</option>
+                <option value="Tarde (14:00 a 18:00 hrs Chile)">Tarde (14:00 a 18:00 hrs Chile)</option>
+                <option value="Vespertino (18:00 a 21:00 hrs Chile)">Vespertino (18:00 a 21:00 hrs Chile)</option>
+                <option value="Disponibilidad flexible">Disponibilidad flexible</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="logistica">Preferencia logística (opcional)</label>
+              <textarea id="logistica" name="logistica" rows="2" placeholder="Puede indicar una preferencia logística (ej. días de la semana). No incluya datos de salud ni información urgente."></textarea>
+              <div class="helper-note">El motivo de consulta lo conversaremos directamente antes de la primera sesión.</div>
+            </div>
+
+            <div class="checkbox-group">
+              <input type="checkbox" id="privacidadCheck" required />
+              <label for="privacidadCheck" style="font-weight: 400;">
+                Confirmo que soy mayor de 18 años y acepto el tratamiento de estos datos logísticos conforme a la <a href="#aviso-privacidad">política de privacidad</a>. Entiendo que este canal no atiende urgencias.
+              </label>
+            </div>
+
+            <button type="submit" class="btn-primary" style="width: 100%;">Enviar solicitud de disponibilidad</button>
+          </form>
+
+          <!-- BLOQUE 12.3: MENSAJE DE GRACIAS (SIN PÍXELES NI PARÁMETROS CLÍNICOS) -->
+          <div class="thank-you-box" id="thankYouMessage" role="status">
+            <h3>Muchas gracias por tu solicitud</h3>
+            <p style="margin-bottom: 0.75rem;">
+              Tus datos se utilizarán únicamente para responderte sobre disponibilidad, horarios y funcionamiento de la consulta. Por favor, no envíes información clínica por este canal.
+            </p>
+            <p style="font-size: 0.9rem;">
+              Si deseas agilizar el envío por correo electrónico, puedes abrir tu mensaje prellenado aquí:
+              <a id="mailtoLink" href="#" style="font-weight: 600; text-decoration: underline;">Enviar correo a ps.tomasmaruri@gmail.com</a>.
+            </p>
+            <p style="margin-top: 0.75rem; font-size: 0.88rem; color: #7A4B22;">
+              Recuerda que este canal no atiende urgencias; ante cualquier riesgo inmediato en Chile, llama gratis al <strong>*4141</strong> (MINSAL) o al <strong>131</strong> (SAMU).
+            </p>
+          </div>
         </div>
-    </section>
+      </div>
+    </div>
+  </section>
 
-    <!-- Footer -->
-    <footer class="py-12 border-t border-gray-100 text-center text-gray-400 text-xs uppercase tracking-widest">
-        &copy; 2026 Psicoterapia Junguiana & Desarrollo Psico-Espiritual. Todos los derechos reservados.
-    </footer>
+  <!-- AVISO DE PRIVACIDAD Y PIE DE PÁGINA -->
+  <footer id="aviso-privacidad">
+    <div class="container">
+      <div class="footer-grid">
+        <div style="max-width: 560px;">
+          <strong style="display: block; margin-bottom: 0.4rem; color: #FFFFFF;">Política de Privacidad y Uso de Datos</strong>
+          <p>
+            Los datos personales ingresados en esta página (nombre, contacto, ubicación y disponibilidad horaria) son tratados exclusivamente por Tomás Maruri Vivanco, Psicólogo, con la única finalidad de responder a solicitudes de información y coordinar citas de psicoterapia online. No se comparten con terceros ni se utilizan para perfiles publicitarios ni remarketing.
+          </p>
+        </div>
+        <div>
+          <strong style="display: block; margin-bottom: 0.4rem; color: #FFFFFF;">Contacto</strong>
+          <p>Tomás Maruri Vivanco — Psicólogo</p>
+          <p>Santiago, Chile · Modalidad Online</p>
+          <p>Correo: <a href="mailto:ps.tomasmaruri@gmail.com">ps.tomasmaruri@gmail.com</a></p>
+        </div>
+      </div>
+      <p style="opacity: 0.85;">
+        © 2026 Tomás Maruri Vivanco — Psicólogo · Modalidad Online. Todos los derechos reservados. Este sitio web tiene fines informativos y no sustituye atención médica ni de urgencia (*4141 / 131 en Chile).
+      </p>
+    </div>
+  </footer>
 
-    <!-- Botón Flotante WhatsApp -->
-    <a href="https://wa.me/+56966712374" class="fixed bottom-8 right-8 bg-[#25D366] text-white w-14 h-14 rounded-full flex items-center justify-center text-2xl shadow-2xl hover:scale-110 transition-transform z-50">
-        <i class="fab fa-whatsapp"></i>
-    </a>
+  <script>
+    document.getElementById("contactForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+      var nombre = document.getElementById("nombre").value.trim();
+      var contacto = document.getElementById("contactoInput").value.trim();
+      var ubicacion = document.getElementById("ubicacion").value.trim();
+      var franja = document.getElementById("franja").value.trim();
+      var logistica = document.getElementById("logistica").value.trim();
 
+      var asunto = encodeURIComponent("Consulta disponibilidad psicoterapia online - " + nombre);
+      var cuerpo = encodeURIComponent(
+        "Hola Tomás,
+
+Quisiera consultar disponibilidad para una primera consulta online.
+
+" +
+        "- Nombre: " + nombre + "
+" +
+        "- Contacto: " + contacto + "
+" +
+        "- Ubicación: " + ubicacion + "
+" +
+        "- Franja horaria preferida: " + franja + "
+" +
+        (logistica ? "- Preferencia logística: " + logistica + "
+" : "") +
+        "
+Entiendo que el motivo de consulta lo conversaremos antes de la primera sesión y que este canal no atiende urgencias."
+      );
+
+      var mailtoHref = "mailto:ps.tomasmaruri@gmail.com?subject=" + asunto + "&body=" + cuerpo;
+      document.getElementById("mailtoLink").setAttribute("href", mailtoHref);
+      document.getElementById("contactForm").style.display = "none";
+      document.getElementById("thankYouMessage").style.display = "block";
+    });
+  </script>
 </body>
 </html>
